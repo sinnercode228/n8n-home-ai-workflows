@@ -270,4 +270,4 @@ docker-compose.yml    n8n + Ollama + Qdrant (+ Caddy), healthchecks, тома
 
 ---
 
-Автор — Грешный Котик ([@sinnercode228](https://github.com/sinnercode228) на GitHub), беру заказы на похожие задачи: Telegram [@sinnercode](https://t.me/sinnercode). Лицензия [MIT](LICENSE).
+Автор — sinnercode ([@sinnercode228](https://github.com/sinnercode228) на GitHub). Ищу работу в штате или на контракте: Telegram [@sinnercode](https://t.me/sinnercode). Лицензия [MIT](LICENSE).
